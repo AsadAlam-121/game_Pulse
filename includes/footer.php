@@ -7,26 +7,26 @@
         
         <div class="footer-section">
             <h3>Site</h3>
-            <a href="#">Home</a>
-            <a href="#">Browse Reviews</a>
-            <a href="#">Top Rated Games</a>
-            <a href="#">New Releases</a>
+            <a href="index.php">Home</a>
+            <a href="browse.php">Browse Reviews</a>
+            <a href="top_rated.php">Top Rated Games</a>
+            <a href="browse.php">New Releases</a>
         </div>
         
         <div class="footer-section">
             <h3>News</h3>
-            <a href="#">Latest News</a>
-            <a href="#">Industry Updates</a>
-            <a href="#">Esports</a>
-            <a href="#">Interviews</a>
+            <a href="news.php">Latest News</a>
+            <a href="news.php">Industry Updates</a>
+            <a href="news.php">Esports</a>
+            <a href="news.php">Interviews</a>
         </div>
         
         <div class="footer-section">
             <h3>About</h3>
-            <a href="#">About Us</a>
-            <a href="#">Contact</a>
-            <a href="#">Privacy Policy</a>
-            <a href="#">Terms of Service</a>
+            <a href="about.php">About Us</a>
+            <a href="about.php">Contact</a>
+            <a href="about.php">Privacy Policy</a>
+            <a href="about.php">Terms of Service</a>
         </div>
     </div>
     

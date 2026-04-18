@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Apr 18, 2026 at 06:04 PM
+-- Generation Time: Apr 18, 2026 at 11:58 PM
 -- Server version: 10.4.32-MariaDB
 -- PHP Version: 8.2.12
 
@@ -98,11 +98,15 @@ CREATE TABLE `game_genres` (
 
 INSERT INTO `game_genres` (`game_id`, `genre_id`) VALUES
 (1, 1),
+(1, 2),
+(1, 4),
 (1, 5),
 (2, 1),
+(3, 1),
 (3, 2),
 (3, 4),
 (4, 1),
+(4, 2),
 (4, 3),
 (4, 5),
 (5, 2),
@@ -113,13 +117,19 @@ INSERT INTO `game_genres` (`game_id`, `genre_id`) VALUES
 (7, 2),
 (7, 4),
 (7, 5),
+(7, 6),
 (8, 6),
 (9, 6),
+(10, 1),
+(10, 5),
 (10, 6),
 (11, 1),
+(11, 2),
 (11, 5),
+(12, 1),
 (12, 2),
 (13, 1),
+(13, 2),
 (14, 1),
 (14, 2);
 
@@ -153,18 +163,23 @@ INSERT INTO `game_platforms` (`game_id`, `platform_name`) VALUES
 (6, 'PS5'),
 (7, 'PC'),
 (7, 'PS5'),
+(7, 'Switch'),
 (7, 'Xbox'),
 (8, 'PC'),
 (8, 'Switch'),
+(8, 'Xbox'),
 (9, 'PC'),
+(9, 'PS5'),
 (9, 'Xbox'),
 (10, 'PC'),
 (10, 'PS5'),
 (10, 'Xbox'),
 (11, 'PC'),
 (11, 'PS5'),
+(11, 'Switch'),
 (11, 'Xbox'),
 (12, 'PC'),
+(12, 'PS5'),
 (12, 'Switch'),
 (13, 'PC'),
 (13, 'PS5'),
@@ -232,7 +247,17 @@ INSERT INTO `reviews` (`id`, `user_id`, `game_id`, `rating`, `comment`, `created
 (15, 3, 2, 5, 'asdasd', '2026-04-18 14:53:50'),
 (16, 3, 12, 5, 'aaaaaa', '2026-04-18 14:54:14'),
 (19, 106, 11, 5, 'this game is amazing', '2026-04-18 15:39:59'),
-(21, 106, 6, 5, 'amazinggggggg', '2026-04-18 15:40:32');
+(21, 106, 6, 5, 'amazinggggggg', '2026-04-18 15:40:32'),
+(22, 101, 10, 5, 'The best RPG ever made hands down.', '2026-04-18 21:49:46'),
+(23, 103, 10, 4, 'Great story but combat takes getting used to.', '2026-04-18 21:49:46'),
+(24, 101, 2, 5, 'Masterpiece of open world design.', '2026-04-18 21:49:46'),
+(25, 102, 2, 5, 'I don\'t even like RPGs but this is incredible.', '2026-04-18 21:49:46'),
+(26, 103, 1, 5, 'Arthur Morgan is the best protagonist.', '2026-04-18 21:49:46'),
+(27, 104, 1, 4, 'A bit slow paced at the start.', '2026-04-18 21:49:46'),
+(28, 104, 7, 5, 'Just one more turn...', '2026-04-18 21:49:46'),
+(29, 101, 7, 4, 'Very complex but rewarding.', '2026-04-18 21:49:46'),
+(30, 102, 11, 5, 'The roguelike loop is perfect.', '2026-04-18 21:49:46'),
+(31, 103, 11, 5, 'I loved every single run.', '2026-04-18 21:49:46');
 
 -- --------------------------------------------------------
 
@@ -336,7 +361,7 @@ ALTER TABLE `genres`
 -- AUTO_INCREMENT for table `reviews`
 --
 ALTER TABLE `reviews`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=22;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=32;
 
 --
 -- AUTO_INCREMENT for table `users`

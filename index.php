@@ -73,14 +73,14 @@ if(!file_exists($hero_image)){
                     
                     <div class="game-card-content">
                         <div class="platforms">
-                            <?php foreach($game['platforms'] as $plat): ?>
-                                <span class="platform-icon"><i class="fab fa-<?php 
-                                    $p = strtolower($plat);
-                                    if($p=='pc') echo 'windows';
-                                    elseif($p=='ps5' || $p=='playstation') echo 'playstation';
-                                    elseif($p=='xbox') echo 'xbox';
-                                    elseif($p=='switch') echo 'nintendo-switch';
-                                    else echo 'gamepad';
+                            <?php foreach ($game['platforms'] as $plat): ?>
+                                <span class="platform-icon"><i class="<?php
+                                $p = strtolower($plat);
+                                if ($p == 'pc') echo 'fab fa-windows';
+                                elseif ($p == 'ps5' || $p == 'playstation') echo 'fab fa-playstation';
+                                elseif ($p == 'xbox') echo 'fab fa-xbox';
+                                elseif ($p == 'switch') echo 'fas fa-gamepad';
+                                else echo 'fas fa-gamepad';
                                 ?>"></i></span>
                             <?php endforeach; ?>
                         </div>
